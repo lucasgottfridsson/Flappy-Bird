@@ -28,5 +28,5 @@ public class Plane : MonoBehaviour
     private void FixedUpdate()
     {
         transform.rotation = Quaternion.Euler(0, 0, _rb.linearVelocity.y * -_rotationSpeed);
-    }
+    } 
 }
