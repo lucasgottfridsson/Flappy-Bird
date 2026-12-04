@@ -357,7 +357,7 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1001 &2768706026316724195
+--- !u!1001 &770062966
 PrefabInstance:
   m_ObjectHideFlags: 0
   serializedVersion: 2
@@ -365,17 +365,25 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: -5651708649668992312, guid: 7acd06b031f6f604e81464cccbb6ba94, type: 3}
+      propertyPath: _rotationSpeed
+      value: 1.6
+      objectReference: {fileID: 0}
+    - target: {fileID: 1683522748580846967, guid: 7acd06b031f6f604e81464cccbb6ba94, type: 3}
+      propertyPath: m_Size.y
+      value: 0.88
+      objectReference: {fileID: 0}
     - target: {fileID: 1694649372110420868, guid: 7acd06b031f6f604e81464cccbb6ba94, type: 3}
       propertyPath: m_Name
-      value: planeRed1_0
+      value: planeRed1_0 (1)
       objectReference: {fileID: 0}
     - target: {fileID: 6235257076091308059, guid: 7acd06b031f6f604e81464cccbb6ba94, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -5.3236704
+      value: -2.2491124
       objectReference: {fileID: 0}
     - target: {fileID: 6235257076091308059, guid: 7acd06b031f6f604e81464cccbb6ba94, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.54786396
+      value: -2.2615283
       objectReference: {fileID: 0}
     - target: {fileID: 6235257076091308059, guid: 7acd06b031f6f604e81464cccbb6ba94, type: 3}
       propertyPath: m_LocalPosition.z
@@ -409,6 +417,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7839369285824247826, guid: 7acd06b031f6f604e81464cccbb6ba94, type: 3}
+      propertyPath: m_FlipX
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7839369285824247826, guid: 7acd06b031f6f604e81464cccbb6ba94, type: 3}
+      propertyPath: m_FlipY
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -420,4 +436,4 @@ SceneRoots:
   m_Roots:
   - {fileID: 519420032}
   - {fileID: 619394802}
-  - {fileID: 2768706026316724195}
+  - {fileID: 770062966}
