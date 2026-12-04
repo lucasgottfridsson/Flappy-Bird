@@ -31,6 +31,7 @@ public class spikespawner : MonoBehaviour
         Instantiate(spikedownpref, spikespawn_from_above.position + new Vector3(0, -1.1f, 0), Quaternion.identity);
 
         FindAnyObjectByType<camerasidescroll>().sidescrollspeed *= 1.01f;
+        FindAnyObjectByType<Plane>().planespeed *= 1.01f;
 
         StartCoroutine(Spikespawner());
 
