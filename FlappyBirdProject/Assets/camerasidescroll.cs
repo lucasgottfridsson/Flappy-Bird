@@ -3,7 +3,7 @@ using UnityEngine;
 public class camerasidescroll : MonoBehaviour
 {
    
-    [SerializeField] float sidescrollspeed;
+    [SerializeField] public float sidescrollspeed;
 
 
    Rigidbody2D camera_rb;

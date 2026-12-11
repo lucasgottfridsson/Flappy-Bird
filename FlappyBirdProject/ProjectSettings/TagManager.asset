@@ -3,16 +3,19 @@
 --- !u!78 &1
 TagManager:
   serializedVersion: 3
-  tags: []
+  tags:
+  - Plane
+  - Spike
+  - DEATH
   layers:
   - Default
   - TransparentFX
   - Ignore Raycast
-  - Plane
+  - spike
   - Water
   - UI
-  - Ground
-  - Spike
+  - plane
+  - 
   - 
   - 
   - 
